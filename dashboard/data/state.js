@@ -1,5 +1,5 @@
 window.__ORCHESTRATOR_STATE__ = {
-  "generatedAt": "2026-12-03T06:30:11.863Z",
+  "generatedAt": "2026-12-04T14:27:50.415Z",
   "mode": "file-backed-v1",
   "trigger": "schedule",
   "stats": {
@@ -217,7 +217,7 @@ window.__ORCHESTRATOR_STATE__ = {
       "activeWorkflowCount": 1,
       "totalRuns": 15,
       "successRate": 100,
-      "lastRunAt": "2026-12-03T06:30:11.862Z"
+      "lastRunAt": "2026-12-04T14:27:50.414Z"
     },
     {
       "id": "vbj-services",
@@ -244,7 +244,7 @@ window.__ORCHESTRATOR_STATE__ = {
       "activeWorkflowCount": 1,
       "totalRuns": 15,
       "successRate": 100,
-      "lastRunAt": "2026-12-03T06:30:11.862Z"
+      "lastRunAt": "2026-12-04T14:27:50.415Z"
     }
   ],
   "workflows": [
@@ -259,7 +259,7 @@ window.__ORCHESTRATOR_STATE__ = {
       "triggerMode": "manual_or_schedule",
       "schedule": "0 13 * * 1-5",
       "lastRunStatus": "succeeded",
-      "lastRunAt": "2026-12-03T06:30:11.862Z",
+      "lastRunAt": "2026-12-04T14:27:50.414Z",
       "stepCount": 3,
       "agentChain": [
         {
@@ -321,7 +321,7 @@ window.__ORCHESTRATOR_STATE__ = {
       "triggerMode": "manual_or_schedule",
       "schedule": "0 8 * * 1-5",
       "lastRunStatus": "succeeded",
-      "lastRunAt": "2026-12-03T06:30:11.862Z",
+      "lastRunAt": "2026-12-04T14:27:50.415Z",
       "stepCount": 3,
       "agentChain": [
         {
@@ -374,6 +374,278 @@ window.__ORCHESTRATOR_STATE__ = {
     }
   ],
   "runs": [
+    {
+      "id": "run_215f589c-fa24-4e4d-8271-75663ae64b99",
+      "workspaceId": "northstar-media",
+      "workspaceName": "Northstar Media",
+      "workflowInstanceId": "northstar-content-daily",
+      "workflowTemplateId": "content-pipeline",
+      "workflowName": "Client Content Assembly",
+      "trigger": "schedule",
+      "status": "succeeded",
+      "startedAt": "2026-12-04T14:27:50.414Z",
+      "finishedAt": "2026-12-04T14:27:50.414Z",
+      "costEstimateUsd": 0.51,
+      "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
+      "primaryArtifact": {
+        "kind": "script",
+        "headline": "Client Content Assembly script draft",
+        "selectedAngle": {
+          "title": "The hidden ops tax",
+          "angle": "Founder-led B2B brands that need repeatable content output lose margin every week because their follow-up path is manual.",
+          "hook": "You do not need more leads. You need fewer leaks.",
+          "cta": "Request a 30-minute audit"
+        },
+        "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. Northstar Media uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Request a 30-minute audit."
+      },
+      "steps": [
+        {
+          "id": "research-signals",
+          "name": "Research Signals",
+          "agentId": "content-researcher",
+          "agentName": "Content Researcher",
+          "executor": "simulated-codex",
+          "status": "succeeded",
+          "startedAt": "2026-12-04T14:27:50.414Z",
+          "finishedAt": "2026-12-04T14:27:50.414Z",
+          "summary": "Captured 3 positioning signals for Northstar Media.",
+          "artifact": {
+            "kind": "research-brief",
+            "headline": "Northstar Media research brief",
+            "bullets": [
+              "Founder-led B2B brands that need repeatable content output care about predictable pipeline, not another shiny tool stack.",
+              "The strongest hook for Content ops for founder-led brands is operational relief, because audience research is ad hoc.",
+              "Competitor pressure is coming from In-house content teams and Freelance creator collectives, but most of them still sell isolated tools instead of orchestrated systems."
+            ]
+          },
+          "logs": [
+            "[2026-12-04T14:27:50.414Z] Scanned ICP: Founder-led B2B brands that need repeatable content output.",
+            "[2026-12-04T14:27:50.414Z] Evaluated campaign theme: Content ops for founder-led brands.",
+            "[2026-12-04T14:27:50.414Z] Flagged primary pain: Audience research is ad hoc."
+          ]
+        },
+        {
+          "id": "generate-angles",
+          "name": "Generate Angles",
+          "agentId": "idea-generator",
+          "agentName": "Idea Generator",
+          "executor": "simulated-codex",
+          "status": "succeeded",
+          "startedAt": "2026-12-04T14:27:50.414Z",
+          "finishedAt": "2026-12-04T14:27:50.414Z",
+          "summary": "Generated 3 usable content angles from the research brief.",
+          "artifact": {
+            "kind": "idea-pack",
+            "headline": "Client Content Assembly angles",
+            "sourceSignals": [
+              "Founder-led B2B brands that need repeatable content output care about predictable pipeline, not another shiny tool stack.",
+              "The strongest hook for Content ops for founder-led brands is operational relief, because audience research is ad hoc.",
+              "Competitor pressure is coming from In-house content teams and Freelance creator collectives, but most of them still sell isolated tools instead of orchestrated systems."
+            ],
+            "ideas": [
+              {
+                "title": "The hidden ops tax",
+                "angle": "Founder-led B2B brands that need repeatable content output lose margin every week because their follow-up path is manual.",
+                "hook": "You do not need more leads. You need fewer leaks.",
+                "cta": "Request a 30-minute audit"
+              },
+              {
+                "title": "Why content fails after 2 weeks",
+                "angle": "Most teams have ideas, but no orchestration layer to turn them into repeatable output.",
+                "hook": "Consistency is not a discipline problem. It is a systems problem.",
+                "cta": "Request a 30-minute audit"
+              },
+              {
+                "title": "Tool stack theater",
+                "angle": "Short-form content studio buyers are tired of vendors selling fragments instead of working systems.",
+                "hook": "If your stack needs a human babysitter, it is not automation.",
+                "cta": "Request a 30-minute audit"
+              }
+            ]
+          },
+          "logs": [
+            "[2026-12-04T14:27:50.414Z] Promoted research signal into 3 angles.",
+            "[2026-12-04T14:27:50.414Z] Attached CTA: Request a 30-minute audit."
+          ]
+        },
+        {
+          "id": "draft-script",
+          "name": "Draft Script",
+          "agentId": "script-writer",
+          "agentName": "Script Writer",
+          "executor": "simulated-codex",
+          "status": "succeeded",
+          "startedAt": "2026-12-04T14:27:50.414Z",
+          "finishedAt": "2026-12-04T14:27:50.414Z",
+          "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
+          "artifact": {
+            "kind": "script",
+            "headline": "Client Content Assembly script draft",
+            "selectedAngle": {
+              "title": "The hidden ops tax",
+              "angle": "Founder-led B2B brands that need repeatable content output lose margin every week because their follow-up path is manual.",
+              "hook": "You do not need more leads. You need fewer leaks.",
+              "cta": "Request a 30-minute audit"
+            },
+            "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. Northstar Media uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Request a 30-minute audit."
+          },
+          "logs": [
+            "[2026-12-04T14:27:50.414Z] Selected angle: The hidden ops tax.",
+            "[2026-12-04T14:27:50.414Z] Generated script CTA: Request a 30-minute audit."
+          ]
+        }
+      ],
+      "logs": [
+        "[2026-12-04T14:27:50.414Z] Workflow Client Content Assembly started for Northstar Media.",
+        "[2026-12-04T14:27:50.414Z] Trigger source: schedule.",
+        "[2026-12-04T14:27:50.414Z] Content Researcher completed Research Signals.",
+        "[2026-12-04T14:27:50.414Z] Scanned ICP: Founder-led B2B brands that need repeatable content output.",
+        "[2026-12-04T14:27:50.414Z] Evaluated campaign theme: Content ops for founder-led brands.",
+        "[2026-12-04T14:27:50.414Z] Flagged primary pain: Audience research is ad hoc.",
+        "[2026-12-04T14:27:50.414Z] Idea Generator completed Generate Angles.",
+        "[2026-12-04T14:27:50.414Z] Promoted research signal into 3 angles.",
+        "[2026-12-04T14:27:50.414Z] Attached CTA: Request a 30-minute audit.",
+        "[2026-12-04T14:27:50.414Z] Script Writer completed Draft Script.",
+        "[2026-12-04T14:27:50.414Z] Selected angle: The hidden ops tax.",
+        "[2026-12-04T14:27:50.414Z] Generated script CTA: Request a 30-minute audit."
+      ]
+    },
+    {
+      "id": "run_07f6f50e-08fa-4b0e-acbf-d7c4f65e8eeb",
+      "workspaceId": "vbj-services",
+      "workspaceName": "VBJ Services",
+      "workflowInstanceId": "vbj-content-daily",
+      "workflowTemplateId": "content-pipeline",
+      "workflowName": "Daily Content Sprint",
+      "trigger": "schedule",
+      "status": "succeeded",
+      "startedAt": "2026-12-04T14:27:50.414Z",
+      "finishedAt": "2026-12-04T14:27:50.415Z",
+      "costEstimateUsd": 0.51,
+      "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
+      "primaryArtifact": {
+        "kind": "script",
+        "headline": "Daily Content Sprint script draft",
+        "selectedAngle": {
+          "title": "The hidden ops tax",
+          "angle": "Agency owners and lean service businesses lose margin every week because their follow-up path is manual.",
+          "hook": "You do not need more leads. You need fewer leaks.",
+          "cta": "Book a workflow teardown"
+        },
+        "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. VBJ Services uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Book a workflow teardown."
+      },
+      "steps": [
+        {
+          "id": "research-signals",
+          "name": "Research Signals",
+          "agentId": "content-researcher",
+          "agentName": "Content Researcher",
+          "executor": "simulated-codex",
+          "status": "succeeded",
+          "startedAt": "2026-12-04T14:27:50.415Z",
+          "finishedAt": "2026-12-04T14:27:50.415Z",
+          "summary": "Captured 3 positioning signals for VBJ Services.",
+          "artifact": {
+            "kind": "research-brief",
+            "headline": "VBJ Services research brief",
+            "bullets": [
+              "Agency owners and lean service businesses care about predictable pipeline, not another shiny tool stack.",
+              "The strongest hook for AI orchestration for lean operators is operational relief, because leads arrive through dms with no qualification.",
+              "Competitor pressure is coming from Done-for-you automation agencies and DIY GTM tool stacks, but most of them still sell isolated tools instead of orchestrated systems."
+            ]
+          },
+          "logs": [
+            "[2026-12-04T14:27:50.415Z] Scanned ICP: Agency owners and lean service businesses.",
+            "[2026-12-04T14:27:50.415Z] Evaluated campaign theme: AI orchestration for lean operators.",
+            "[2026-12-04T14:27:50.415Z] Flagged primary pain: Leads arrive through DMs with no qualification."
+          ]
+        },
+        {
+          "id": "generate-angles",
+          "name": "Generate Angles",
+          "agentId": "idea-generator",
+          "agentName": "Idea Generator",
+          "executor": "simulated-codex",
+          "status": "succeeded",
+          "startedAt": "2026-12-04T14:27:50.415Z",
+          "finishedAt": "2026-12-04T14:27:50.415Z",
+          "summary": "Generated 3 usable content angles from the research brief.",
+          "artifact": {
+            "kind": "idea-pack",
+            "headline": "Daily Content Sprint angles",
+            "sourceSignals": [
+              "Agency owners and lean service businesses care about predictable pipeline, not another shiny tool stack.",
+              "The strongest hook for AI orchestration for lean operators is operational relief, because leads arrive through dms with no qualification.",
+              "Competitor pressure is coming from Done-for-you automation agencies and DIY GTM tool stacks, but most of them still sell isolated tools instead of orchestrated systems."
+            ],
+            "ideas": [
+              {
+                "title": "The hidden ops tax",
+                "angle": "Agency owners and lean service businesses lose margin every week because their follow-up path is manual.",
+                "hook": "You do not need more leads. You need fewer leaks.",
+                "cta": "Book a workflow teardown"
+              },
+              {
+                "title": "Why content fails after 2 weeks",
+                "angle": "Most teams have ideas, but no orchestration layer to turn them into repeatable output.",
+                "hook": "Consistency is not a discipline problem. It is a systems problem.",
+                "cta": "Book a workflow teardown"
+              },
+              {
+                "title": "Tool stack theater",
+                "angle": "AI automation consultancy buyers are tired of vendors selling fragments instead of working systems.",
+                "hook": "If your stack needs a human babysitter, it is not automation.",
+                "cta": "Book a workflow teardown"
+              }
+            ]
+          },
+          "logs": [
+            "[2026-12-04T14:27:50.415Z] Promoted research signal into 3 angles.",
+            "[2026-12-04T14:27:50.415Z] Attached CTA: Book a workflow teardown."
+          ]
+        },
+        {
+          "id": "draft-script",
+          "name": "Draft Script",
+          "agentId": "script-writer",
+          "agentName": "Script Writer",
+          "executor": "simulated-codex",
+          "status": "succeeded",
+          "startedAt": "2026-12-04T14:27:50.415Z",
+          "finishedAt": "2026-12-04T14:27:50.415Z",
+          "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
+          "artifact": {
+            "kind": "script",
+            "headline": "Daily Content Sprint script draft",
+            "selectedAngle": {
+              "title": "The hidden ops tax",
+              "angle": "Agency owners and lean service businesses lose margin every week because their follow-up path is manual.",
+              "hook": "You do not need more leads. You need fewer leaks.",
+              "cta": "Book a workflow teardown"
+            },
+            "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. VBJ Services uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Book a workflow teardown."
+          },
+          "logs": [
+            "[2026-12-04T14:27:50.415Z] Selected angle: The hidden ops tax.",
+            "[2026-12-04T14:27:50.415Z] Generated script CTA: Book a workflow teardown."
+          ]
+        }
+      ],
+      "logs": [
+        "[2026-12-04T14:27:50.414Z] Workflow Daily Content Sprint started for VBJ Services.",
+        "[2026-12-04T14:27:50.414Z] Trigger source: schedule.",
+        "[2026-12-04T14:27:50.415Z] Content Researcher completed Research Signals.",
+        "[2026-12-04T14:27:50.415Z] Scanned ICP: Agency owners and lean service businesses.",
+        "[2026-12-04T14:27:50.415Z] Evaluated campaign theme: AI orchestration for lean operators.",
+        "[2026-12-04T14:27:50.415Z] Flagged primary pain: Leads arrive through DMs with no qualification.",
+        "[2026-12-04T14:27:50.415Z] Idea Generator completed Generate Angles.",
+        "[2026-12-04T14:27:50.415Z] Promoted research signal into 3 angles.",
+        "[2026-12-04T14:27:50.415Z] Attached CTA: Book a workflow teardown.",
+        "[2026-12-04T14:27:50.415Z] Script Writer completed Draft Script.",
+        "[2026-12-04T14:27:50.415Z] Selected angle: The hidden ops tax.",
+        "[2026-12-04T14:27:50.415Z] Generated script CTA: Book a workflow teardown."
+      ]
+    },
     {
       "id": "run_5dc88e01-bdc5-4a90-8c96-502a6e058788",
       "workspaceId": "northstar-media",
@@ -4180,278 +4452,6 @@ window.__ORCHESTRATOR_STATE__ = {
         "[2026-11-13T14:05:36.003Z] Script Writer completed Draft Script.",
         "[2026-11-13T14:05:36.003Z] Selected angle: The hidden ops tax.",
         "[2026-11-13T14:05:36.003Z] Generated script CTA: Book a workflow teardown."
-      ]
-    },
-    {
-      "id": "run_6d1308fb-c7cf-4c66-bb17-8ab5ce0aa88c",
-      "workspaceId": "northstar-media",
-      "workspaceName": "Northstar Media",
-      "workflowInstanceId": "northstar-content-daily",
-      "workflowTemplateId": "content-pipeline",
-      "workflowName": "Client Content Assembly",
-      "trigger": "schedule",
-      "status": "succeeded",
-      "startedAt": "2026-11-12T14:47:00.549Z",
-      "finishedAt": "2026-11-12T14:47:00.550Z",
-      "costEstimateUsd": 0.51,
-      "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
-      "primaryArtifact": {
-        "kind": "script",
-        "headline": "Client Content Assembly script draft",
-        "selectedAngle": {
-          "title": "The hidden ops tax",
-          "angle": "Founder-led B2B brands that need repeatable content output lose margin every week because their follow-up path is manual.",
-          "hook": "You do not need more leads. You need fewer leaks.",
-          "cta": "Request a 30-minute audit"
-        },
-        "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. Northstar Media uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Request a 30-minute audit."
-      },
-      "steps": [
-        {
-          "id": "research-signals",
-          "name": "Research Signals",
-          "agentId": "content-researcher",
-          "agentName": "Content Researcher",
-          "executor": "simulated-codex",
-          "status": "succeeded",
-          "startedAt": "2026-11-12T14:47:00.550Z",
-          "finishedAt": "2026-11-12T14:47:00.550Z",
-          "summary": "Captured 3 positioning signals for Northstar Media.",
-          "artifact": {
-            "kind": "research-brief",
-            "headline": "Northstar Media research brief",
-            "bullets": [
-              "Founder-led B2B brands that need repeatable content output care about predictable pipeline, not another shiny tool stack.",
-              "The strongest hook for Content ops for founder-led brands is operational relief, because audience research is ad hoc.",
-              "Competitor pressure is coming from In-house content teams and Freelance creator collectives, but most of them still sell isolated tools instead of orchestrated systems."
-            ]
-          },
-          "logs": [
-            "[2026-11-12T14:47:00.550Z] Scanned ICP: Founder-led B2B brands that need repeatable content output.",
-            "[2026-11-12T14:47:00.550Z] Evaluated campaign theme: Content ops for founder-led brands.",
-            "[2026-11-12T14:47:00.550Z] Flagged primary pain: Audience research is ad hoc."
-          ]
-        },
-        {
-          "id": "generate-angles",
-          "name": "Generate Angles",
-          "agentId": "idea-generator",
-          "agentName": "Idea Generator",
-          "executor": "simulated-codex",
-          "status": "succeeded",
-          "startedAt": "2026-11-12T14:47:00.550Z",
-          "finishedAt": "2026-11-12T14:47:00.550Z",
-          "summary": "Generated 3 usable content angles from the research brief.",
-          "artifact": {
-            "kind": "idea-pack",
-            "headline": "Client Content Assembly angles",
-            "sourceSignals": [
-              "Founder-led B2B brands that need repeatable content output care about predictable pipeline, not another shiny tool stack.",
-              "The strongest hook for Content ops for founder-led brands is operational relief, because audience research is ad hoc.",
-              "Competitor pressure is coming from In-house content teams and Freelance creator collectives, but most of them still sell isolated tools instead of orchestrated systems."
-            ],
-            "ideas": [
-              {
-                "title": "The hidden ops tax",
-                "angle": "Founder-led B2B brands that need repeatable content output lose margin every week because their follow-up path is manual.",
-                "hook": "You do not need more leads. You need fewer leaks.",
-                "cta": "Request a 30-minute audit"
-              },
-              {
-                "title": "Why content fails after 2 weeks",
-                "angle": "Most teams have ideas, but no orchestration layer to turn them into repeatable output.",
-                "hook": "Consistency is not a discipline problem. It is a systems problem.",
-                "cta": "Request a 30-minute audit"
-              },
-              {
-                "title": "Tool stack theater",
-                "angle": "Short-form content studio buyers are tired of vendors selling fragments instead of working systems.",
-                "hook": "If your stack needs a human babysitter, it is not automation.",
-                "cta": "Request a 30-minute audit"
-              }
-            ]
-          },
-          "logs": [
-            "[2026-11-12T14:47:00.550Z] Promoted research signal into 3 angles.",
-            "[2026-11-12T14:47:00.550Z] Attached CTA: Request a 30-minute audit."
-          ]
-        },
-        {
-          "id": "draft-script",
-          "name": "Draft Script",
-          "agentId": "script-writer",
-          "agentName": "Script Writer",
-          "executor": "simulated-codex",
-          "status": "succeeded",
-          "startedAt": "2026-11-12T14:47:00.550Z",
-          "finishedAt": "2026-11-12T14:47:00.550Z",
-          "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
-          "artifact": {
-            "kind": "script",
-            "headline": "Client Content Assembly script draft",
-            "selectedAngle": {
-              "title": "The hidden ops tax",
-              "angle": "Founder-led B2B brands that need repeatable content output lose margin every week because their follow-up path is manual.",
-              "hook": "You do not need more leads. You need fewer leaks.",
-              "cta": "Request a 30-minute audit"
-            },
-            "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. Northstar Media uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Request a 30-minute audit."
-          },
-          "logs": [
-            "[2026-11-12T14:47:00.550Z] Selected angle: The hidden ops tax.",
-            "[2026-11-12T14:47:00.550Z] Generated script CTA: Request a 30-minute audit."
-          ]
-        }
-      ],
-      "logs": [
-        "[2026-11-12T14:47:00.549Z] Workflow Client Content Assembly started for Northstar Media.",
-        "[2026-11-12T14:47:00.549Z] Trigger source: schedule.",
-        "[2026-11-12T14:47:00.550Z] Content Researcher completed Research Signals.",
-        "[2026-11-12T14:47:00.550Z] Scanned ICP: Founder-led B2B brands that need repeatable content output.",
-        "[2026-11-12T14:47:00.550Z] Evaluated campaign theme: Content ops for founder-led brands.",
-        "[2026-11-12T14:47:00.550Z] Flagged primary pain: Audience research is ad hoc.",
-        "[2026-11-12T14:47:00.550Z] Idea Generator completed Generate Angles.",
-        "[2026-11-12T14:47:00.550Z] Promoted research signal into 3 angles.",
-        "[2026-11-12T14:47:00.550Z] Attached CTA: Request a 30-minute audit.",
-        "[2026-11-12T14:47:00.550Z] Script Writer completed Draft Script.",
-        "[2026-11-12T14:47:00.550Z] Selected angle: The hidden ops tax.",
-        "[2026-11-12T14:47:00.550Z] Generated script CTA: Request a 30-minute audit."
-      ]
-    },
-    {
-      "id": "run_3a914ded-5197-46b2-b9e5-4b559f9c0eb6",
-      "workspaceId": "vbj-services",
-      "workspaceName": "VBJ Services",
-      "workflowInstanceId": "vbj-content-daily",
-      "workflowTemplateId": "content-pipeline",
-      "workflowName": "Daily Content Sprint",
-      "trigger": "schedule",
-      "status": "succeeded",
-      "startedAt": "2026-11-12T14:47:00.549Z",
-      "finishedAt": "2026-11-12T14:47:00.550Z",
-      "costEstimateUsd": 0.51,
-      "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
-      "primaryArtifact": {
-        "kind": "script",
-        "headline": "Daily Content Sprint script draft",
-        "selectedAngle": {
-          "title": "The hidden ops tax",
-          "angle": "Agency owners and lean service businesses lose margin every week because their follow-up path is manual.",
-          "hook": "You do not need more leads. You need fewer leaks.",
-          "cta": "Book a workflow teardown"
-        },
-        "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. VBJ Services uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Book a workflow teardown."
-      },
-      "steps": [
-        {
-          "id": "research-signals",
-          "name": "Research Signals",
-          "agentId": "content-researcher",
-          "agentName": "Content Researcher",
-          "executor": "simulated-codex",
-          "status": "succeeded",
-          "startedAt": "2026-11-12T14:47:00.550Z",
-          "finishedAt": "2026-11-12T14:47:00.550Z",
-          "summary": "Captured 3 positioning signals for VBJ Services.",
-          "artifact": {
-            "kind": "research-brief",
-            "headline": "VBJ Services research brief",
-            "bullets": [
-              "Agency owners and lean service businesses care about predictable pipeline, not another shiny tool stack.",
-              "The strongest hook for AI orchestration for lean operators is operational relief, because leads arrive through dms with no qualification.",
-              "Competitor pressure is coming from Done-for-you automation agencies and DIY GTM tool stacks, but most of them still sell isolated tools instead of orchestrated systems."
-            ]
-          },
-          "logs": [
-            "[2026-11-12T14:47:00.550Z] Scanned ICP: Agency owners and lean service businesses.",
-            "[2026-11-12T14:47:00.550Z] Evaluated campaign theme: AI orchestration for lean operators.",
-            "[2026-11-12T14:47:00.550Z] Flagged primary pain: Leads arrive through DMs with no qualification."
-          ]
-        },
-        {
-          "id": "generate-angles",
-          "name": "Generate Angles",
-          "agentId": "idea-generator",
-          "agentName": "Idea Generator",
-          "executor": "simulated-codex",
-          "status": "succeeded",
-          "startedAt": "2026-11-12T14:47:00.550Z",
-          "finishedAt": "2026-11-12T14:47:00.550Z",
-          "summary": "Generated 3 usable content angles from the research brief.",
-          "artifact": {
-            "kind": "idea-pack",
-            "headline": "Daily Content Sprint angles",
-            "sourceSignals": [
-              "Agency owners and lean service businesses care about predictable pipeline, not another shiny tool stack.",
-              "The strongest hook for AI orchestration for lean operators is operational relief, because leads arrive through dms with no qualification.",
-              "Competitor pressure is coming from Done-for-you automation agencies and DIY GTM tool stacks, but most of them still sell isolated tools instead of orchestrated systems."
-            ],
-            "ideas": [
-              {
-                "title": "The hidden ops tax",
-                "angle": "Agency owners and lean service businesses lose margin every week because their follow-up path is manual.",
-                "hook": "You do not need more leads. You need fewer leaks.",
-                "cta": "Book a workflow teardown"
-              },
-              {
-                "title": "Why content fails after 2 weeks",
-                "angle": "Most teams have ideas, but no orchestration layer to turn them into repeatable output.",
-                "hook": "Consistency is not a discipline problem. It is a systems problem.",
-                "cta": "Book a workflow teardown"
-              },
-              {
-                "title": "Tool stack theater",
-                "angle": "AI automation consultancy buyers are tired of vendors selling fragments instead of working systems.",
-                "hook": "If your stack needs a human babysitter, it is not automation.",
-                "cta": "Book a workflow teardown"
-              }
-            ]
-          },
-          "logs": [
-            "[2026-11-12T14:47:00.550Z] Promoted research signal into 3 angles.",
-            "[2026-11-12T14:47:00.550Z] Attached CTA: Book a workflow teardown."
-          ]
-        },
-        {
-          "id": "draft-script",
-          "name": "Draft Script",
-          "agentId": "script-writer",
-          "agentName": "Script Writer",
-          "executor": "simulated-codex",
-          "status": "succeeded",
-          "startedAt": "2026-11-12T14:47:00.550Z",
-          "finishedAt": "2026-11-12T14:47:00.550Z",
-          "summary": "Drafted a short-form script around the angle \"The hidden ops tax\".",
-          "artifact": {
-            "kind": "script",
-            "headline": "Daily Content Sprint script draft",
-            "selectedAngle": {
-              "title": "The hidden ops tax",
-              "angle": "Agency owners and lean service businesses lose margin every week because their follow-up path is manual.",
-              "hook": "You do not need more leads. You need fewer leaks.",
-              "cta": "Book a workflow teardown"
-            },
-            "script": "Stop calling your problem a lead-gen issue. If you are still routing inbound demand by hand, your pipeline is leaking before sales even starts. VBJ Services uses orchestrated agents to research, qualify, and follow up without founder babysitting. The point is not more AI noise. The point is a system that actually ships. Book a workflow teardown."
-          },
-          "logs": [
-            "[2026-11-12T14:47:00.550Z] Selected angle: The hidden ops tax.",
-            "[2026-11-12T14:47:00.550Z] Generated script CTA: Book a workflow teardown."
-          ]
-        }
-      ],
-      "logs": [
-        "[2026-11-12T14:47:00.549Z] Workflow Daily Content Sprint started for VBJ Services.",
-        "[2026-11-12T14:47:00.549Z] Trigger source: schedule.",
-        "[2026-11-12T14:47:00.550Z] Content Researcher completed Research Signals.",
-        "[2026-11-12T14:47:00.550Z] Scanned ICP: Agency owners and lean service businesses.",
-        "[2026-11-12T14:47:00.550Z] Evaluated campaign theme: AI orchestration for lean operators.",
-        "[2026-11-12T14:47:00.550Z] Flagged primary pain: Leads arrive through DMs with no qualification.",
-        "[2026-11-12T14:47:00.550Z] Idea Generator completed Generate Angles.",
-        "[2026-11-12T14:47:00.550Z] Promoted research signal into 3 angles.",
-        "[2026-11-12T14:47:00.550Z] Attached CTA: Book a workflow teardown.",
-        "[2026-11-12T14:47:00.550Z] Script Writer completed Draft Script.",
-        "[2026-11-12T14:47:00.550Z] Selected angle: The hidden ops tax.",
-        "[2026-11-12T14:47:00.550Z] Generated script CTA: Book a workflow teardown."
       ]
     }
   ]
